@@ -1,0 +1,11 @@
+{
+  "input_file": "data/traits.parquet",
+  "total_input_traits": 850,
+  "after_filter": 34,
+  "filter_pass_rate_pct": 4.0,
+  "total_time_seconds": 4.4,
+  "outputs": {
+    "filtered_traits": "outputs//filtered_traits.parquet",
+    "multi_domain_results": "outputs//multi_domain_results.parquet"
+  }
+}

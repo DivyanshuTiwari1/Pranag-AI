@@ -1,0 +1,15 @@
+{
+  "run_name": "multidomain_run",
+  "duration_s": 0.2555115222930908,
+  "samples": [
+    {
+      "elapsed_s": 0.0007619857788085938,
+      "cpu_pct": 0.0,
+      "ram_used_mb": 10731.8,
+      "ram_pct": 89.5,
+      "gpu_mem_used_mb": 0,
+      "gpu_mem_total_mb": 4096,
+      "gpu_utilization_pct": 0
+    }
+  ]
+}

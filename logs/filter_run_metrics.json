@@ -1,0 +1,15 @@
+{
+  "run_name": "filter_run",
+  "duration_s": 1.8886704444885254,
+  "samples": [
+    {
+      "elapsed_s": 0.0014431476593017578,
+      "cpu_pct": 0.0,
+      "ram_used_mb": 10697.6,
+      "ram_pct": 89.2,
+      "gpu_mem_used_mb": 0,
+      "gpu_mem_total_mb": 4096,
+      "gpu_utilization_pct": 0
+    }
+  ]
+}
